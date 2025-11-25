@@ -20,12 +20,15 @@
     "@voltagent/server-hono": "^1.0.0",
     "ai": "^5.0.98",
     "dotenv": "^16.4.7",
-    "ollama-ai-provider": "^1.2.0",
-    "zod": "^3.25.76"
+    "ollama-ai-provider-v2": "^1.5.5",
+    "papaparse": "^5.5.3",
+    "zod": "^4.1.12"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
     "@types/node": "^22.10.5",
+    "@types/papaparse": "^5.5.0",
+    "@types/uuid": "^10.0.0",
     "tsdown": "^0.15.2",
     "tsx": "^4.19.2",
     "typescript": "^5.7.3"
