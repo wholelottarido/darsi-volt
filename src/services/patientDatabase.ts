@@ -3,7 +3,7 @@ import path from "path";
 import Papa from "papaparse";
 import { v4 as uuidv4 } from "uuid";
 
-// Normalize names for comparison: remove diacritics, punctuation, collapse spaces, lowercase
+
 function normalizeName(s: string): string {
   if (!s) return "";
   // NFD separates base characters from diacritics; remove combining marks (\p{M})
@@ -16,7 +16,6 @@ function normalizeName(s: string): string {
     .trim();
 }
 
-// Simple Levenshtein distance for fuzzy matching
 function levenshtein(a: string, b: string): number {
   const al = a.length;
   const bl = b.length;

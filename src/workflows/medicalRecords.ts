@@ -22,7 +22,7 @@ export const medicalRecordsWorkflow = createWorkflowChain({
     userId: z.string().describe("ID of the healthcare provider"),
     userRole: z.enum(["nurse", "doctor", "specialist"]).describe("Role of user"),
     // Optional fields for updates
-    newData: z.record(z.any()).optional().describe("New data for update actions"),
+    newData: z.record(z.string(), z.any()).optional().describe("New data for update actions"),
   }),
   result: z.object({
     success: z.boolean(),

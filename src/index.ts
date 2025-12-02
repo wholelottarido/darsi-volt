@@ -10,7 +10,6 @@ import { expenseApprovalWorkflow } from "./workflows/indexworkflow";
 import { medicalRecordsWorkflow, patientIntakeWorkflow } from "./workflows/medicalRecords";
 
 // Import tools
-import { weatherTool } from "./tools/indextools";
 import {
   searchPatientTool,
   getPatientHealthSummaryTool,
@@ -164,7 +163,6 @@ System will use last patient context automatically.`,
     addPatientConditionTool,
     managePatientMedicationTool,
     monitorPatientStatusTool,
-    weatherTool,
   ],
   memory,
 });
